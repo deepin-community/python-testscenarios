@@ -9,6 +9,7 @@ Build-Depends:
  dh-python,
  openstack-pkg-tools (>= 99~),
  python3-all,
+ python3-pbr,
  python3-setuptools,
  python3-testtools,
 Standards-Version: 4.2.0
@@ -19,6 +20,7 @@ Homepage: https://launchpad.net/testscenarios
 Package: python3-testscenarios
 Architecture: all
 Depends:
+ python3-pbr,
  python3-testtools,
  ${misc:Depends},
  ${python3:Depends},

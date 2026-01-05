@@ -1,3 +1,22 @@
+python-testscenarios (0.5.0-6) unstable; urgency=medium
+
+  * Add testtools-2.8.2-compat.patch (Closes: #1124202).
+  * Add fix-assertEquals-is-removed.patch.
+
+ -- Thomas Goirand <zigo@debian.org>  Mon, 29 Dec 2025 10:50:33 +0100
+
+python-testscenarios (0.5.0-5) unstable; urgency=medium
+
+  * Add missing pbr (build-)depends (Closes: #1099276).
+
+ -- Thomas Goirand <zigo@debian.org>  Mon, 03 Mar 2025 16:09:49 +0100
+
+python-testscenarios (0.5.0-4) unstable; urgency=medium
+
+  * Add extend-diff-ignore to ignore egg-info (Closes: #1045636).
+
+ -- Thomas Goirand <zigo@debian.org>  Tue, 15 Aug 2023 15:50:10 +0200
+
 python-testscenarios (0.5.0-3) unstable; urgency=medium
 
   [ Mattia Rizzolo ]
