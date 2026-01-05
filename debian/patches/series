@@ -1,1 +1,3 @@
 fix-Makefile-to-use-py3.patch
+testtools-2.8.2-compat.patch
+fix-assertEquals-is-removed.patch
